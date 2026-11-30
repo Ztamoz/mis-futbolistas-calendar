@@ -65,12 +65,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3e71d4b57f74816cabfcd9a7559bbbde@mis-futbolistas
-DTSTAMP:20260926T030000Z
+DTSTAMP:20261130T210000Z
 SUMMARY:🇪🇸 Spain @ 🇨🇿 Czechia
 DTSTART:20261112T194500Z
 DTEND:20261112T214500Z
 LOCATION:Epet Arena\, Prague
-DESCRIPTION:UEFA Nations League\nGroup A3 • Matchday 5\nEnglish: FOX Sp
+DESCRIPTION:Final: Czechia 0-2 Spain\nUEFA Nations League\nGroup A3 • Matchday 5\nEnglish: FOX Sp
  orts: FS1 / FS2 / FOX Soccer Plus (varies by match)\nSpanish: ViX
 URL:https://app.notion.com/3e71d4b57f74816cabfcd9a7559bbbde
 CATEGORIES:Football
@@ -79,12 +79,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3e71d4b57f7481e1ad90c3c38fc77d89@mis-futbolistas
-DTSTAMP:20260926T030000Z
+DTSTAMP:20261130T210000Z
 SUMMARY:🇪🇸 Spain vs 🇬🇧 England
 DTSTART:20261115T194500Z
 DTEND:20261115T214500Z
 LOCATION:Estadio Metropolitano\, Madrid
-DESCRIPTION:UEFA Nations League\nGroup A3 • Matchday 6\nEnglish: FOX Sp
+DESCRIPTION:Final: Spain 2-3 England\nUEFA Nations League\nGroup A3 • Matchday 6\nEnglish: FOX Sp
  orts: FS1 / FS2 / FOX Soccer Plus (varies by match)\nSpanish: ViX
 URL:https://app.notion.com/3e71d4b57f7481e1ad90c3c38fc77d89
 CATEGORIES:Football
