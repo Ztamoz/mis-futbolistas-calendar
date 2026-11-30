@@ -78,12 +78,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3e71d4b57f7481d8a68cc2f4eee8d31e@mis-futbolistas
-DTSTAMP:20261031T190000Z
+DTSTAMP:20261130T210000Z
 SUMMARY:🔵🔴 Barça vs Alavés
 DTSTART:20261031T200000Z
 DTEND:20261031T220000Z
 LOCATION:Spotify Camp Nou
-DESCRIPTION:LaLiga\nMatchday 11\nKickoff confirmed 31 Oct 2026\nEnglish: ESPN+\nSpanis
+DESCRIPTION:Final: Barcelona 6-1 Alaves\nLaLiga\nMatchday 11\nKickoff confirmed 31 Oct 2026\nEnglish: ESPN+\nSpanis
  h: ESPN+
 URL:https://app.notion.com/3e71d4b57f7481d8a68cc2f4eee8d31e
 CATEGORIES:Football
@@ -92,12 +92,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3e71d4b57f7481b8b622d509e229719b@mis-futbolistas
-DTSTAMP:20260926T040500Z
+DTSTAMP:20261130T210000Z
 SUMMARY:🔵🔴 Barça vs 🇬🇧 Aston Villa
 DTSTART:20261103T200000Z
 DTEND:20261103T220000Z
 LOCATION:Spotify Camp Nou
-DESCRIPTION:UEFA Champions League\nLeague phase • Matchday 4\nEnglish: 
+DESCRIPTION:Final: Barcelona 3-0 Aston Villa\nUEFA Champions League\nLeague phase • Matchday 4\nEnglish: 
  Paramount+\nSpanish: ViX\; selected matches also on TUDN / UniMás / Uni
  vision
 URL:https://app.notion.com/3e71d4b57f7481b8b622d509e229719b
@@ -107,12 +107,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3e71d4b57f7481e3b44ff1c03d1f9ceb@mis-futbolistas
-DTSTAMP:20261031T190000Z
+DTSTAMP:20261130T210000Z
 SUMMARY:🔵🔴 Barça @ Atlético Madrid
 DTSTART:20261108T200000Z
 DTEND:20261108T220000Z
 LOCATION:Riyadh Air Metropolitano\, Madrid
-DESCRIPTION:LaLiga\nMatchday 12\nKickoff confirmed 31 Oct 2026\nEnglish: ESPN+\nSpanis
+DESCRIPTION:Final: Atletico Madrid 1-2 Barcelona\nLaLiga\nMatchday 12\nKickoff confirmed 31 Oct 2026\nEnglish: ESPN+\nSpanis
  h: ESPN+
 URL:https://app.notion.com/3e71d4b57f7481e3b44ff1c03d1f9ceb
 CATEGORIES:Football
@@ -121,12 +121,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3e71d4b57f7481769deedad71a4bb5f2@mis-futbolistas
-DTSTAMP:20261031T190000Z
+DTSTAMP:20261130T210000Z
 SUMMARY:🔵🔴 Barça vs Villarreal
 DTSTART:20261122T130000Z
 DTEND:20261122T150000Z
 LOCATION:Spotify Camp Nou
-DESCRIPTION:LaLiga\nMatchday 13\nKickoff confirmed 31 Oct 2026\nEnglish: ESPN+\nSpanis
+DESCRIPTION:Final: Barcelona 3-2 Villarreal\nLaLiga\nMatchday 13\nKickoff confirmed 31 Oct 2026\nEnglish: ESPN+\nSpanis
  h: ESPN+
 URL:https://app.notion.com/3e71d4b57f7481769deedad71a4bb5f2
 CATEGORIES:Football
@@ -135,12 +135,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3e71d4b57f748144ba86ccbd208b5eb6@mis-futbolistas
-DTSTAMP:20260926T040500Z
+DTSTAMP:20261130T210000Z
 SUMMARY:🔵🔴 Barça @ 🇦🇿 Sabah
 DTSTART:20261125T174500Z
 DTEND:20261125T194500Z
 LOCATION:Baku Olympic Stadium
-DESCRIPTION:UEFA Champions League\nLeague phase • Matchday 5\nEnglish: 
+DESCRIPTION:Final: Sabah 1-4 Barcelona\nUEFA Champions League\nLeague phase • Matchday 5\nEnglish: 
  Paramount+\nSpanish: ViX\; selected matches also on TUDN / UniMás / Uni
  vision
 URL:https://app.notion.com/3e71d4b57f748144ba86ccbd208b5eb6
@@ -193,12 +193,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3e71d4b57f7481919f5cda6a9cf1a0ed@mis-futbolistas
-DTSTAMP:20260926T040500Z
+DTSTAMP:20261130T210000Z
 SUMMARY:🔵🔴 Barça @ Málaga
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART:20261212T173000Z
+DTEND:20261212T193000Z
 LOCATION:La Rosaleda\, Málaga
-DESCRIPTION:LaLiga\nMatchday 16\nKickoff time TBA\nEnglish: ESPN+\nSpanis
+DESCRIPTION:LaLiga\nMatchday 16\nKickoff confirmed\nEnglish: ESPN+\nSpanis
  h: ESPN+
 URL:https://app.notion.com/3e71d4b57f7481919f5cda6a9cf1a0ed
 CATEGORIES:Football
@@ -207,12 +207,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3e71d4b57f748126bfd9e2c05d297c80@mis-futbolistas
-DTSTAMP:20260926T040500Z
+DTSTAMP:20261130T210000Z
 SUMMARY:🔵🔴 Barça vs Real Sociedad
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART:20261219T200000Z
+DTEND:20261219T220000Z
 LOCATION:Spotify Camp Nou
-DESCRIPTION:LaLiga\nMatchday 17\nKickoff time TBA\nEnglish: ESPN+\nSpanis
+DESCRIPTION:LaLiga\nMatchday 17\nKickoff confirmed\nEnglish: ESPN+\nSpanis
  h: ESPN+
 URL:https://app.notion.com/3e71d4b57f748126bfd9e2c05d297c80
 CATEGORIES:Football
